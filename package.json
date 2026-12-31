@@ -1,0 +1,15 @@
+{
+  "name": "loot-elevator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dark fantasy roguelite HTML5 dungeon game built with vanilla ES modules",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
